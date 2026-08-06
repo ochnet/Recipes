@@ -1,22 +1,20 @@
+@"
+
 \---
 
 layout: home
 
-title: Sweet Treats \& Recipe Journal
+title: Home
 
 \---
 
 
 
-Welcome to my dessert recipe collection!
+\# Welcome to my Recipes
 
 
 
-\### Recipes
+This is the home of my recipe collection.
 
-add link here later\* \[Cardamom Tres Leches Cake]({{ '/desserts/cardamom-tres-leches' | relative\_url }})
-
-
-
-
+"@ | Out-File -FilePath index.md -Encoding utf8
 
