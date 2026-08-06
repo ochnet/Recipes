@@ -2,6 +2,13 @@
 description: My personal recipe collection
 theme: minima
 
+remote_theme: jekyll/minima
+plugins:
+  - jekyll-remote-theme
+
+minima:
+  skin: dark   # auto = follows system, or  "dark" / "classic"
+
 # Optional – nice extras
 author:
-  name: Ten Cho
+  name: Tencho
